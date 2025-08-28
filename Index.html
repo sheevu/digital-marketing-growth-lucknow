@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudarshan AI Labs - Digital Marketing & SEO in Lucknow</title>
+    
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter for a clean, modern look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="https://www.sudarshan-ai-labs.com/favicon.ico" type="image/x-icon">
+
+    <style>
+        /* Custom styles for a polished look */
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Light gray background */
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #4f46e5, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .cta-button {
+            transition: all 0.3s ease;
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        /* Animation for elements on scroll */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in-section {
+            opacity: 0;
+            animation: fadeIn 1s ease-out forwards;
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-indigo-600">Sudarshan AI Labs</a>
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="#services" class="text-gray-600 hover:text-indigo-600">Services</a>
+                <a href="#dukkan" class="text-gray-600 hover:text-indigo-600">₹89 Dukaan</a>
+                <a href="#case-studies" class="text-gray-600 hover:text-indigo-600">Case Studies</a>
+                <a href="#faq" class="text-gray-600 hover:text-indigo-600">FAQs</a>
+                <a href="https://www.sudarshan-ai-labs.com/" target="_blank" class="cta-button bg-indigo-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-indigo-700">Contact Us</a>
+            </div>
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-gray-600 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4">
+            <a href="#services" class="block text-gray-600 hover:text-indigo-600 py-2">Services</a>
+            <a href="#dukkan" class="block text-gray-600 hover:text-indigo-600 py-2">₹89 Dukaan</a>
+            <a href="#case-studies" class="block text-gray-600 hover:text-indigo-600 py-2">Case Studies</a>
+            <a href="#faq" class="block text-gray-600 hover:text-indigo-600 py-2">FAQs</a>
+            <a href="https://www.sudarshan-ai-labs.com/" target="_blank" class="block mt-2 cta-button bg-indigo-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-indigo-700 text-center">Contact Us</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="bg-white py-20 md:py-32">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">
+                    <span class="gradient-text">Skyrocket Your Lucknow Business</span> in 2025
+                </h1>
+                <p class="mt-6 text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
+                    Your ultimate guide to <a href="https://www.sudarshan-ai-labs.com/" target="_blank" class="text-indigo-600 font-semibold hover:underline">Digital Marketing</a>, <a href="https://www.sudarshan-ai-labs.com/" target="_blank" class="text-indigo-600 font-semibold hover:underline">SEO</a>, and <a href="https://www.sudarshan-ai-labs.com/" target="_blank" class="text-indigo-600 font-semibold hover:underline">Online Sales Growth</a> with Sudarshan AI Labs.
+                </p>
+                <div class="mt-10">
+                    <a href="https://www.sudarshan-ai-labs.com/" target="_blank" class="cta-button bg-indigo-600 text-white font-bold text-lg px-8 py-4 rounded-lg hover:bg-indigo-700">
+                        Start Your Growth Journey
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Digital Imperative Section -->
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold">The Digital Imperative: Why Lucknow Businesses Must Act Now</h2>
+                <p class="mt-6 text-lg text-gray-600 max-w-3xl mx-auto">
+                    Lucknow is witnessing a massive shift to online commerce. Consumers now discover, research, and buy online. For any small business, from a kirana store to a local brand, a strong digital footprint isn't just an advantage—it's essential for survival. Embracing this change is your path to reaching a wider audience and achieving sustainable <a href="https://www.sudarshan-ai-labs.com/" target="_blank" class="text-indigo-600 font-semibold hover:underline">Online sales growth Lucknow</a>.
+                </p>
+            </div>
+        </section>
+
+        <!-- The ₹89 Digital Dukaan Section -->
+        <section id="dukkan" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                     <span class="text-sm font-semibold text-indigo-600 bg-indigo-100 px-3 py-1 rounded-full">FLAGSHIP SOLUTION</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-4">The ₹89 Digital Dukaan: Your Store, Online 24/7</h2>
+                    <p class="mt-4 text-gray-600 max-w-2xl mx-auto">Stop losing sales to missed calls and manual diaries. For less than the cost of chai and samosas, launch a powerful online store that works directly on WhatsApp.</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="bg-gray-50 p-6 rounded-xl card-hover">
+                        <h3 class="font-bold text-lg mb-2">Works on WhatsApp</h3>
+                        <p class="text-gray-600">Customers order via WhatsApp and your store auto-replies. No app download needed.</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-xl card-hover">
+                        <h3 class="font-bold text-lg mb-2">Hindi/English CRM</h3>
+                        <p class="text-gray-600">Manage customers in the language you're comfortable with. No language barrier.</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-xl card-hover">
+                        <h3 class="font-bold text-lg mb-2">AI-Powered Sales</h3>
+                        <p class="text-gray-600">Our AI bot suggests bundles (e.g., tea + sugar) to increase your order value automatically.</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-xl card-hover">
+                        <h3 class="font-bold text-lg mb-2">Auto-Billing & Reports</h3>
+                        <p class="text-gray-600">Bills are auto-generated, and you get clear daily sales reports. Know your profit and loss instantly.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- How it Works Section -->
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">Launch Your Store in Under 10 Minutes</h2>
+                </div>
+                <div class="grid md:grid-cols-3 gap-12 text-center">
+                    <div>
+                        <div class="flex items-center justify-center h-16 w-16 rounded-full bg-indigo-100 text-indigo-600 mx-auto mb-4">
+                           <p class="font-bold text-2xl">1</p>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">WhatsApp "Digital"</h3>
+                        <p class="text-gray-600">Send "Digital" to our WhatsApp number to begin. We'll instantly send your unique store link.</p>
+                    </div>
+                     <div>
+                        <div class="flex items-center justify-center h-16 w-16 rounded-full bg-indigo-100 text-indigo-600 mx-auto mb-4">
+                           <p class="font-bold text-2xl">2</p>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Add Your Items</h3>
+                        <p class="text-gray-600">Easily add your products. Our AI will even auto-suggest categories to make it faster.</p>
+                    </div>
+                     <div>
+                        <div class="flex items-center justify-center h-16 w-16 rounded-full bg-indigo-100 text-indigo-600 mx-auto mb-4">
+                           <p class="font-bold text-2xl">3</p>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Share & Sell 24/7</h3>
+                        <p class="text-gray-600">Share your store link with customers on WhatsApp, Facebook, and start accepting orders anytime.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Competitor Comparison Section -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">Stop Paying High Commissions</h2>
+                    <p class="mt-4 text-gray-600 max-w-2xl mx-auto">See how the ₹89 Sudarshan Dukaan compares to big apps like Blinkit and Zepto.</p>
+                </div>
+                <div class="max-w-4xl mx-auto">
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                        <table class="w-full text-left">
+                            <thead class="bg-gray-50">
+                                <tr>
+                                    <th class="p-4 font-semibold">Feature</th>
+                                    <th class="p-4 font-semibold text-center">Blinkit / Instamart</th>
+                                    <th class="p-4 font-semibold text-center bg-indigo-100">₹89 Sudarshan Dukaan</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y">
+                                <tr>
+                                    <td class="p-4 font-semibold">Commission</td>
+                                    <td class="p-4 text-center text-red-600">20-25% per order</td>
+                                    <td class="p-4 text-center text-green-600 font-bold">₹0 Commission</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 font-semibold">Monthly Cost</td>
+                                    <td class="p-4 text-center">Variable & High</td>
+                                    <td class="p-4 text-center font-bold">₹89 Flat Fee</td>
+                                </tr>
+                                 <tr>
+                                    <td class="p-4 font-semibold">Customer Data</td>
+                                    <td class="p-4 text-center">Owned by the App</td>
+                                    <td class="p-4 text-center font-bold">Owned by You</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 font-semibold">Language Support</td>
+                                    <td class="p-4 text-center">English Only</td>
+                                    <td class="p-4 text-center font-bold">Hindi & English</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 font-semibold">Control</td>
+                                    <td class="p-4 text-center">Limited</td>
+                                    <td class="p-4 text-center font-bold">Full Retailer Control</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">Our Core Digital Marketing Services</h2>
+                    <p class="mt-4 text-gray-600 max-w-2xl mx-auto">Beyond the Digital Dukaan, we offer a full suite of services to build your brand and dominate the Lucknow market.</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="bg-white p-8 rounded-xl shadow-lg card-hover">
+                        <h3 class="text-xl font-bold mb-3">Digital Marketing Agency Lucknow</h3>
+                        <p class="text-gray-600">Holistic strategies including content marketing, PPC, and email campaigns tailored for Lucknow's audience.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-lg card-hover">
+                        <h3 class="text-xl font-bold mb-3">SEO Services Lucknow</h3>
+                        <p class="text-gray-600">Dominate Google search results for local keywords with our expert on-page, off-page, and technical SEO.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-lg card-hover">
+                        <h3 class="text-xl font-bold mb-3">Social Media Marketing Lucknow</h3>
+                        <p class="text-gray-600">Engage and convert on Facebook & Instagram. We create content that resonates with the local culture and drives action.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-lg card-hover">
+                        <h3 class="text-xl font-bold mb-3">E-commerce Growth Strategies 2025</h3>
+                        <p class="text-gray-600">Future-proof your online store with AI-powered personalization, mobile-first design, and omnichannel experiences.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Case Studies Section -->
+        <section id="case-studies" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">Success Stories from Lucknow</h2>
+                    <p class="mt-4 text-gray-600 max-w-2xl mx-auto">Real results for local businesses, just like yours.</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-gray-50 rounded-xl shadow-lg overflow-hidden card-hover">
+                        <div class="p-8">
+                            <span class="text-sm font-semibold text-indigo-600 bg-indigo-100 px-3 py-1 rounded-full">MSME Growth</span>
+                            <h3 class="text-2xl font-bold mt-4">Sharma Kirana, Lucknow</h3>
+                            <p class="mt-2 text-gray-600">Before, they had 30-40 missed calls daily. After sharing their ₹89 Dukaan link in WhatsApp groups, they saw a 25% jump in orders, adding ₹12,000 extra per month to their income.</p>
+                            <a href="https://www.sudarshan-ai-labs.com/" target="_blank" class="mt-6 inline-block text-indigo-600 font-semibold hover:underline">Learn More &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 rounded-xl shadow-lg overflow-hidden card-hover">
+                        <div class="p-8">
+                            <span class="text-sm font-semibold text-pink-600 bg-pink-100 px-3 py-1 rounded-full">Hyperlocal Success</span>
+                            <h3 class="text-2xl font-bold mt-4">Chai Stall to Online Sensation</h3>
+                            <p class="mt-2 text-gray-600">A chaiwala in Alambagh used our AI tools and a ₹100/day Google Ads campaign to earn an extra ₹15,000 in just one month. A true digital transformation story.</p>
+                            <a href="https://www.sudarshan-ai-labs.com/" target="_blank" class="mt-6 inline-block text-indigo-600 font-semibold hover:underline">See How He Did It &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- FAQ Section -->
+        <section id="faq" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">Frequently Asked Questions</h2>
+                </div>
+                <div class="max-w-3xl mx-auto space-y-4">
+                    <!-- FAQ Item 1 -->
+                    <div class="bg-white rounded-lg shadow-md">
+                        <button class="faq-question w-full flex justify-between items-center text-left p-5 font-semibold">
+                            <span>Do I need GST to start my ₹89 Digital Dukaan?</span>
+                            <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="faq-answer px-5 pb-5 text-gray-600">
+                            <p>No, GST is not required for local dukaan sales. You can start selling immediately without any complicated paperwork.</p>
+                        </div>
+                    </div>
+                    <!-- FAQ Item 2 -->
+                    <div class="bg-white rounded-lg shadow-md">
+                        <button class="faq-question w-full flex justify-between items-center text-left p-5 font-semibold">
+                            <span>Can I add pictures of my products?</span>
+                            <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="faq-answer px-5 pb-5 text-gray-600">
+                            <p>Yes, absolutely. The system fully supports a WhatsApp-based catalogue where you can add pictures for all your items.</p>
+                        </div>
+                    </div>
+                    <!-- FAQ Item 3 -->
+                    <div class="bg-white rounded-lg shadow-md">
+                        <button class="faq-question w-full flex justify-between items-center text-left p-5 font-semibold">
+                            <span>Is there a lock-in period or contract?</span>
+                            <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="faq-answer px-5 pb-5 text-gray-600">
+                            <p>No, there is no lock-in contract. It's a simple monthly plan, and you can choose to stop at any time without any penalty.</p>
+                        </div>
+                    </div>
+                     <!-- FAQ Item 4 -->
+                    <div class="bg-white rounded-lg shadow-md">
+                        <button class="faq-question w-full flex justify-between items-center text-left p-5 font-semibold">
+                            <span>Do I need any technical experience or training?</span>
+                            <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="faq-answer px-5 pb-5 text-gray-600">
+                            <p>Not at all. The entire system is designed to be extremely simple. If you can use WhatsApp, you can run your Digital Dukaan. We also provide free digital marketing training for our Lucknow partners.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="bg-indigo-700 text-white">
+            <div class="container mx-auto px-6 py-20 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold">Ready to Transform Your Lucknow Business?</h2>
+                <p class="mt-4 text-indigo-200 max-w-2xl mx-auto">Don't let your competition get ahead. Embrace the power of digital marketing with a trusted local partner. Let's build your future, today.</p>
+                <div class="mt-10">
+                    <a href="https://www.sudarshan-ai-labs.com/" target="_blank" class="cta-button bg-white text-indigo-700 font-bold text-lg px-8 py-4 rounded-lg hover:bg-gray-100">
+                        Get Your Free Consultation
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto px-6 py-10">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold">Sudarshan AI Labs</h3>
+                    <p class="mt-2 text-gray-400">Your partner for digital growth in Lucknow and beyond.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold">Quick Links</h4>
+                    <ul class="mt-2 space-y-2">
+                        <li><a href="#services" class="text-gray-400 hover:text-white">Services</a></li>
+                        <li><a href="#dukkan" class="text-gray-400 hover:text-white">₹89 Dukaan</a></li>
+                        <li><a href="#case-studies" class="text-gray-400 hover:text-white">Case Studies</a></li>
+                        <li><a href="https://www.sudarshan-ai-labs.com/" target="_blank" class="text-gray-400 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold">Connect With Us</h4>
+                    <!-- Social media icons can be added here -->
+                    <p class="mt-2 text-gray-400">Follow us on social media for the latest updates and tips.</p>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-700 text-center text-gray-500 text-sm">
+                <p>&copy; 2025 Sudarshan AI Labs. All rights reserved. | Made with ❤️ in Lucknow</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // JavaScript for fade-in animations on scroll
+        const faders = document.querySelectorAll('.fade-in-section');
+        if (faders.length > 0) {
+            const appearOptions = {
+                threshold: 0.2,
+                rootMargin: "0px 0px -100px 0px"
+            };
+            const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) {
+                        return;
+                    } else {
+                        entry.target.style.animation = `fadeIn 1s ease-out forwards`;
+                        appearOnScroll.unobserve(entry.target);
+                    }
+                });
+            }, appearOptions);
+            faders.forEach(fader => {
+                appearOnScroll.observe(fader);
+            });
+        }
+        
+        // JavaScript for FAQ accordion
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const icon = question.querySelector('svg');
+                
+                if (answer.style.maxHeight) {
+                    answer.style.maxHeight = null;
+                    icon.style.transform = 'rotate(0deg)';
+                } else {
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                    icon.style.transform = 'rotate(180deg)';
+                }
+            });
+        });
+
+    </script>
+
+</body>
+</html>
